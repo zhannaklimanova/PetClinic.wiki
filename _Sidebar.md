@@ -22,10 +22,10 @@
 [Plan](https://github.com/zhannaklimanova/PetClinic/wiki/Acceptance-Testing#plan) <br>
 [Report](https://github.com/zhannaklimanova/PetClinic/wiki/Acceptance-Testing#report) <br>
 
-## [Non-Functional Testing]()
-[Plan]() <br>
-[Report]() <br>
+## [Non-Functional Testing](https://github.com/zhannaklimanova/PetClinic/wiki/Non-Functional-Testing)
+[Plan](https://github.com/zhannaklimanova/PetClinic/wiki/Non-Functional-Testing#plan) <br>
+[Report](https://github.com/zhannaklimanova/PetClinic/wiki/Non-Functional-Testing#report) <br>
 
-## [Test Automation]()
+## [Test Automation](https://github.com/zhannaklimanova/PetClinic/wiki/Test-Automation)
 
-## [Applications of Testing Techniques]()
+## [Applications of Testing Techniques](https://github.com/zhannaklimanova/PetClinic/wiki/Applications-of-Testing-Techniques)
