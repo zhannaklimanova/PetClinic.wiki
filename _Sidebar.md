@@ -10,9 +10,9 @@
 [Plan](https://github.com/zhannaklimanova/PetClinic/wiki/Unit-Testing#plan) <br>
 [Report](https://github.com/zhannaklimanova/PetClinic/wiki/Unit-Testing#report) <br>
 
-## [Integration Testing]()
-[Plan]() <br>
-[Report]() <br>
+## [Integration Testing](https://github.com/zhannaklimanova/PetClinic/wiki/Integration-Testing)
+[Plan](https://github.com/zhannaklimanova/PetClinic/wiki/Integration-Testing#plan) <br>
+[Report](https://github.com/zhannaklimanova/PetClinic/wiki/Integration-Testing#report) <br>
 
 ## [API Testing]()
 [Plan]() <br>
