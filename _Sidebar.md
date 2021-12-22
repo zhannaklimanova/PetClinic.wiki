@@ -18,9 +18,9 @@
 [Plan](https://github.com/zhannaklimanova/PetClinic/wiki/API-Testing#plan) <br>
 [Report](https://github.com/zhannaklimanova/PetClinic/wiki/API-Testing#report) <br>
 
-## [Acceptance Testing]()
-[Plan]() <br>
-[Report]() <br>
+## [Acceptance Testing](https://github.com/zhannaklimanova/PetClinic/wiki/Acceptance-Testing)
+[Plan](https://github.com/zhannaklimanova/PetClinic/wiki/Acceptance-Testing#plan) <br>
+[Report](https://github.com/zhannaklimanova/PetClinic/wiki/Acceptance-Testing#report) <br>
 
 ## [Non-Functional Testing]()
 [Plan]() <br>
