@@ -38,8 +38,8 @@ Linwei Yuan: linwei.yuan@mcgill.ca <br>
 #### Testing Ideas:
 Based on the exploratory session, the following test ideas were derived:
 
-- Generate large amounts of owner and pet object data to stress test the system -> [Actual performance test cases derived from this idea](https://github.com/McGill-ECSE429-Fall2021/project-test-08/blob/master/src/test/java/org/springframework/samples/petclinic/performance/PerformanceTests.java).
-- Automate the API testing process with MockMVC Spring MVC test framework -> [Actual controller test cases derived from this idea](https://github.com/McGill-ECSE429-Fall2021/project-test-08/tree/master/src/test/java/org/springframework/samples/petclinic/controller). 
+- Generate large amounts of owner and pet object data to stress test the system -> [Actual performance test cases derived from this idea](https://github.com/zhannaklimanova/PetClinic/blob/master/src/test/java/org/springframework/samples/petclinic/performance/PerformanceTests.java).
+- Automate the API testing process with MockMVC Spring MVC test framework -> [Actual controller test cases derived from this idea](https://github.com/zhannaklimanova/PetClinic/tree/master/src/test/java/org/springframework/samples/petclinic/controller). 
 
 
 ## Black Box Techniques for API Testing
