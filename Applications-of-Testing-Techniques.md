@@ -49,7 +49,7 @@ Since there was only GET and POST requests, it was determined that each endpoint
 
 
 ## White Box Techniques for API Testing
-The testing technique used for the project was white box testing control flow-oriented approach. The first stage of the testing technique involved setting [code coverage goals](https://github.com/McGill-ECSE429-Fall2021/project-test-08/wiki/Test-Plan#test-coverage-objectives) for the methods, lines, and branches on the unit, integration, and API test levels. After setting the coverage goals, the preliminary test methods were written out for each test level. It was decided that for each method, the tester must ensure that all if/else statements, for loops, and exceptions were tested. 
+The testing technique used for the project was white box testing control flow-oriented approach. The first stage of the testing technique involved setting code coverage goals for the methods, lines, and branches on the unit, integration, and API test levels. After setting the coverage goals, the preliminary test methods were written out for each test level. It was decided that for each method, the tester must ensure that all if/else statements, for loops, and exceptions were tested. 
 
 ### Preliminary Test Suite
 Note that during test development, some of these methods may have been removed or more methods have been added to increase method, line, and branch coverage. All tests can be found by navigating to the respective test folder in the project repository.
