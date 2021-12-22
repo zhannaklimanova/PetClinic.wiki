@@ -1,7 +1,7 @@
-# [PetClinic Group Test Project](https://github.com/zhannaklimanova/PetClinic/wiki)
+# [PetClinic Test Suite](https://github.com/zhannaklimanova/PetClinic/wiki)
 
 ## [Test Plan](https://github.com/zhannaklimanova/PetClinic/wiki/Test-Plan)
-[Test Coverage Objectives](https://github.com/zhannaklimanova/PetClinic/wiki/Test-Plan#testing-goals) <br>
+[Test Coverage Objectives](https://github.com/zhannaklimanova/PetClinic/wiki/Test-Plan#test-coverage-objectives) <br>
 [Achieved Coverage](https://github.com/zhannaklimanova/PetClinic/wiki#summary-of-achieved-coverage) <br>
 
 ## [Roles and Responsibilities]()
