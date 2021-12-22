@@ -14,9 +14,9 @@
 [Plan](https://github.com/zhannaklimanova/PetClinic/wiki/Integration-Testing#plan) <br>
 [Report](https://github.com/zhannaklimanova/PetClinic/wiki/Integration-Testing#report) <br>
 
-## [API Testing]()
-[Plan]() <br>
-[Report]() <br>
+## [API Testing](https://github.com/zhannaklimanova/PetClinic/wiki/API-Testing)
+[Plan](https://github.com/zhannaklimanova/PetClinic/wiki/API-Testing#plan) <br>
+[Report](https://github.com/zhannaklimanova/PetClinic/wiki/API-Testing#report) <br>
 
 ## [Acceptance Testing]()
 [Plan]() <br>
