@@ -4,7 +4,7 @@
 [Test Coverage Objectives](https://github.com/zhannaklimanova/PetClinic/wiki/Test-Plan#test-coverage-objectives) <br>
 [Achieved Coverage](https://github.com/zhannaklimanova/PetClinic/wiki#summary-of-achieved-coverage) <br>
 
-## [Roles and Responsibilities]()
+## [Roles and Responsibilities](https://github.com/zhannaklimanova/PetClinic/wiki/Roles-and-Responsibilities)
 
 ## [Unit Testing]()
 [Plan]() <br>
